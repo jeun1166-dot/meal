@@ -1,0 +1,6 @@
+{
+  "name": "씨마스고등학교 급식",
+  "description": "한국 시간(KST) 날짜 기준으로 동적 작동하는 급식 식단표, 영양 계산 및 알레르기 필터 맞춤형 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

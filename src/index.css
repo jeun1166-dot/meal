@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'GmarketSans';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@theme {
+  --color-primary: #3c5500;
+  --color-on-primary: #ffffff;
+  --color-secondary: #596338;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #dde8b2;
+  --color-on-secondary-container: #5f693d;
+  --color-tertiary: #5a4a43;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-fixed: #f5ded4;
+  --color-tertiary-fixed-dim: #d8c2b8;
+  --color-on-tertiary-fixed-variant: #53433c;
+  --color-background: #fff8f3;
+  --color-on-background: #201b11;
+  --color-surface: #fff8f3;
+  --color-on-surface: #201b11;
+  --color-on-surface-variant: #444939;
+  --color-surface-container: #f8ecdc;
+  --color-surface-container-low: #fef2e2;
+  --color-surface-container-high: #f3e6d7;
+  --color-surface-container-highest: #ede1d1;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #747967;
+  --color-outline-variant: #c4c9b4;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  --font-sans: "Plus Jakarta Sans", "Noto Sans KR", ui-sans-serif, system-ui;
+  --font-gmarket: "GmarketSans", sans-serif;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  background-color: #fff8f3;
+  color: #201b11;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.custom-card-shadow {
+  box-shadow: 0px 10px 30px rgba(79, 111, 0, 0.05);
+}
+
+.font-gmarket {
+  font-family: 'GmarketSans', sans-serif;
+}
